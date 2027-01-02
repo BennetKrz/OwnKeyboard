@@ -1,0 +1,4 @@
+*.lck
+.history/
+fp-info-cache
+*-backups/
